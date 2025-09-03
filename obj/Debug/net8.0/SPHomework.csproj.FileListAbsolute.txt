@@ -1,0 +1,14 @@
+C:\Users\Миша\source\repos\SPHomework\SPHomework\bin\Debug\net8.0\SPHomework.exe
+C:\Users\Миша\source\repos\SPHomework\SPHomework\bin\Debug\net8.0\SPHomework.deps.json
+C:\Users\Миша\source\repos\SPHomework\SPHomework\bin\Debug\net8.0\SPHomework.runtimeconfig.json
+C:\Users\Миша\source\repos\SPHomework\SPHomework\bin\Debug\net8.0\SPHomework.dll
+C:\Users\Миша\source\repos\SPHomework\SPHomework\bin\Debug\net8.0\SPHomework.pdb
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.AssemblyInfoInputs.cache
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.AssemblyInfo.cs
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.csproj.CoreCompileInputs.cache
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.dll
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\refint\SPHomework.dll
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.pdb
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\SPHomework.genruntimeconfig.cache
+C:\Users\Миша\source\repos\SPHomework\SPHomework\obj\Debug\net8.0\ref\SPHomework.dll
